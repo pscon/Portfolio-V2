@@ -1,5 +1,9 @@
 # Ekunola Paul O. - Portfolio
 
+> **This portfolio has moved.** Visit the new site at [https://paulekunola.vercel.app/](https://paulekunola.vercel.app/).
+>
+> This repository is kept for reference. The old site (https://ekunolapaul.vercel.app/) permanently redirects to the new one through `vercel.json`.
+
 Welcome to my portfolio project! This repository contains the source code for my personal portfolio, showcasing my skills, projects, and experiences.
 
 ## Table of Contents
